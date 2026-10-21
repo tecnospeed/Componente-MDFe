@@ -1,4 +1,12 @@
-﻿## [11.1.7.12]
+﻿## [12.1.0.6]
+
+**Correções**
+
+* [ODSML-34873](http://odoo.tecnospeed.local/odoo/project/40/tasks/34873) - Ajustando mensagem de erro quando erro feito a conversão de um XML.
+* [ODSML-14364](http://odoo.tecnospeed.local/odoo/project/40/tasks/14364) - Ajustando a impressão em lote de MDFe.
+* [ODSML-14395](http://odoo.tecnospeed.local/odoo/project/40/tasks/14395) - correção do erro 'Could not compile used unit MDFeX_TLB.pas' no Delphi 7.
+
+## [11.1.7.12]
 
 **[BETA]**
 * [ODSML-29373](http://odoo.tecnospeed.local/odoo/project/40/tasks/29373) - NT 2026.004 Adequações CNPJ Alfanumérico
@@ -199,6 +207,7 @@ DSML-1066 - Foi alterado o RTM da versão 3.00a para mostrar as `Informações d
 **Correções:**
 
 - Alteração de funções que estavam sem retorno padrão.
+
 
 
 
