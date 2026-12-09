@@ -1,4 +1,14 @@
-﻿## [12.1.0.6]
+﻿## [12.1.0.9]
+
+Novidades
+
+* [ODSML-36931](http://odoo.tecnospeed.local/odoo/project/40/tasks/36931) - Adicionada a propriedade DadosPFX para utilizar o certificado A1 em base64, somente em memória (requer HttpLibs com sbb).
+
+Correções
+
+* [ODSML-27530](http://odoo.tecnospeed.local/odoo/project/40/tasks/27530) - MDF-e – DAMDFE 3.00b (Retrato e Paisagem): o endereço do emitente agora sai na ordem Logradouro, Número, Complemento, Bairro, como pede a MOC. Antes o bairro saía primeiro.
+
+## [12.1.0.6]
 
 **Correções**
 
@@ -207,6 +217,7 @@ DSML-1066 - Foi alterado o RTM da versão 3.00a para mostrar as `Informações d
 **Correções:**
 
 - Alteração de funções que estavam sem retorno padrão.
+
 
 
 
